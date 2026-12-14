@@ -55,7 +55,7 @@ def schema():
         "logo": "https://www.onoranzelasindone.it/assets/img/logo.png",
         "telephone": TEL_FISSO, "email": EMAIL,
         "openingHours": "Mo-Su 00:00-23:59",
-        "areaServed": ["Tolmezzo", "Carnia", "Alto Friuli", "Pontebba", "Canal del Ferro", "Val Canale"],
+        "areaServed": ["Tolmezzo", "Carnia", "Alto Friuli", "Val Degano", "Resiutta", "Val Resia", "Moggio Udinese", "Pontebba", "Canal del Ferro", "Val Canale", "Tarvisio", "Italia", "Estero"],
         "address": {"@type": "PostalAddress", "streetAddress": "Via Morgagni 2/A", "postalCode": "33028",
                     "addressLocality": "Tolmezzo", "addressRegion": "UD", "addressCountry": "IT"},
         "department": [
@@ -122,7 +122,7 @@ def foot():
   <div class="foot-grid">
     <div>
       <a class="foot-logo" href="index.html"><img src="assets/img/logo.png" alt="La Sindone Onoranze Funebri"></a>
-      <p>Onoranze funebri a Tolmezzo e in tutto l'Alto Friuli: Carnia, Canal del Ferro e Val Canale. Funerali religiosi e civili, cremazione, trasporti in Italia e all'estero, lavori cimiteriali.</p>
+      <p>Onoranze funebri a Tolmezzo e in tutto l'Alto Friuli: Carnia, Canal del Ferro e Val Canale. Organizziamo funerali ovunque in Italia e all'estero. Riti religiosi e civili, cremazione, trasporti, lavori cimiteriali.</p>
       <div class="rete"><img src="assets/img/rete-imprese-funebri.png" alt="Rete Imprese Funebri"><span>Esclusivista per l'Alto Friuli<br>Rete Imprese Funebri</span></div>
     </div>
     <div><h3>Contatti</h3><ul>
@@ -271,10 +271,10 @@ f"""
 
 <section aria-labelledby="zone"><div class="wrap" style="text-align:center">
   <span class="eyebrow">Dove operiamo</span>
-  <h2 id="zone">In tutto l'Alto Friuli</h2>
+  <h2 id="zone">In tutto l'Alto Friuli, e ovunque in Italia e all'estero</h2>
   <p class="lead center" style="max-width:60ch">Interveniamo in qualsiasi ospedale, clinica, casa di riposo o abitazione privata, e organizziamo trasporti ovunque sia necessario, in Italia e all'estero.</p>
   <div class="zones" style="margin:28px 0 48px">
-    <span>Tolmezzo</span><span>Carnia</span><span>Pontebba</span><span>Canal del Ferro</span><span>Val Canale</span><span>Tarvisio</span><span>Moggio Udinese</span><span>Chiusaforte</span><span>Enemonzo</span>
+    <span>Tolmezzo</span><span>Carnia</span><span>Val Degano</span><span>Resiutta</span><span>Val Resia</span><span>Moggio Udinese</span><span>Canal del Ferro</span><span>Val Canale</span><span>Tarvisio</span>
   </div>
   {sedi_block()}
 </div></section>
@@ -466,7 +466,7 @@ page_hero("Chi siamo", "Chi siamo", "La Sindone, di Floreani Sandra",
   <div class="prose">
     <p class="lead">La fiducia che le famiglie ripongono in noi nasce da un impegno semplice: alleggerire il peso dell'organizzazione e delle incombenze, perché un momento così difficile sia il più possibile sereno.</p>
     <p>Affrontiamo questo compito con <strong>sensibilità e discrezione</strong>, offrendo un'assistenza immediata e completa. Siamo sempre reperibili, 24 ore su 24, fine settimana e festivi compresi, e organizziamo qualsiasi rito, civile o religioso, nel rispetto di ogni convinzione e credo.</p>
-    <p>Con la sede di Tolmezzo e l'agenzia di Pontebba seguiamo le famiglie della Carnia, del Canal del Ferro e della Val Canale.</p>
+    <p>Con la sede di Tolmezzo e l'agenzia di Pontebba seguiamo le famiglie della Carnia, del Canal del Ferro e della Val Canale. E quando serve andiamo oltre: organizziamo funerali e trasporti ovunque in Italia e all'estero.</p>
   </div>
 </div></section>
 <section class="alt"><div class="wrap">
