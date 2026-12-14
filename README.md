@@ -32,7 +32,8 @@ Tenute, perché autentiche o coerenti:
 - Sala cofani
 - Camera ardente
 - Composizioni floreali
-- Prato di iris (sfondo hero)
+- Foto della rosa sul cofano (sfondo hero, fornita dal cliente) e nuovo ritratto di Sandra in alta risoluzione
+- Prato di iris (non più usato in home)
 - Urna, candela, epigrafi, bronzi, firma della previdenza
 
 **Scartate**:

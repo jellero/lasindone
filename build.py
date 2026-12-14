@@ -198,7 +198,10 @@ f"""
     </div>
     <p class="hero-note">Sede a Tolmezzo · Agenzie a Pontebba e Resiutta · Interveniamo in abitazioni, ospedali e case di riposo</p>
   </div>
-  <aside class="urgent-card" aria-label="È appena mancato un vostro caro">
+
+</div></section>
+<section class="urgent-strip"><div class="wrap">
+  <aside class="urgent-card urgent-row" aria-label="È appena mancato un vostro caro">
     <h2>È appena mancata una persona cara?</h2>
     <p style="color:var(--ink-soft);margin:0">Chiamateci a qualsiasi ora, anche di notte e nei giorni festivi:</p>
     <a class="phone-big" href="tel:{TEL_CELL}">{TEL_CELL_TXT}</a>
@@ -238,7 +241,7 @@ f"""
 
 <section aria-labelledby="sandra"><div class="wrap split">
   <div>
-    <div class="photo"><img src="assets/img/sandra-ufficio.webp" alt="Sandra Floreani, titolare di La Sindone, nel suo ufficio di Tolmezzo" loading="lazy" width="540" height="337"></div>
+    <div class="photo"><img src="assets/img/sandra-ritratto.webp" alt="Sandra Floreani, titolare di La Sindone, nel suo ufficio di Tolmezzo" loading="lazy" width="960" height="958"></div>
   </div>
   <div>
     <span class="eyebrow">Chi vi risponde</span>
@@ -459,7 +462,7 @@ PAGES["chi-siamo.html"] = ("Chi siamo – La Sindone di Floreani Sandra, Tolmezz
 page_hero("Chi siamo", "Chi siamo", "La Sindone, di Floreani Sandra",
  "Un punto di riferimento affidabile per le famiglie dell'Alto Friuli, che sanno di poter contare su di noi in ogni momento.") + f"""
 <section><div class="wrap split">
-  <div class="photo"><img src="assets/img/sandra-ufficio.webp" alt="Sandra Floreani nel suo ufficio" loading="lazy"></div>
+  <div class="photo"><img src="assets/img/sandra-ritratto.webp" alt="Sandra Floreani nel suo ufficio" loading="lazy"></div>
   <div class="prose">
     <p class="lead">La fiducia che le famiglie ripongono in noi nasce da un impegno semplice: alleggerire il peso dell'organizzazione e delle incombenze, perché un momento così difficile sia il più possibile sereno.</p>
     <p>Affrontiamo questo compito con <strong>sensibilità e discrezione</strong>, offrendo un'assistenza immediata e completa. Siamo sempre reperibili, 24 ore su 24, fine settimana e festivi compresi, e organizziamo qualsiasi rito, civile o religioso, nel rispetto di ogni convinzione e credo.</p>
