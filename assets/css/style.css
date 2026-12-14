@@ -237,3 +237,9 @@ section{padding:84px 0}
 .urgent-row .phone-big{grid-column:2;grid-row:1/3;margin:0}
 .urgent-row ol{grid-column:3;grid-row:1/3;margin:0}
 @media (max-width:900px){.urgent-row{grid-template-columns:1fr;margin-top:-32px}.urgent-row>*{grid-column:1!important;grid-row:auto!important}}
+.sedi{max-width:860px;margin:0 auto}
+.sede{padding:34px 32px;text-align:left}
+.sede .tag{font-size:1.05rem;letter-spacing:.14em;color:var(--wine);margin-bottom:6px}
+.sede h3{font-size:2.1rem}
+.sede address{font-size:1.12rem}
+.credit a{color:#efe6dc;font-weight:600}

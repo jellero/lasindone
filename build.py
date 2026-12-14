@@ -17,7 +17,6 @@ CATALOGO_LIVE = "https://www.onoranzelasindone.it/catalogo/"
 SEDI = [
     ("Sede", "Tolmezzo", "Via Morgagni 2/A", "33028 Tolmezzo (UD)"),
     ("Agenzia", "Pontebba", "Via Zardini 34", "33016 Pontebba (UD)"),
-    ("Agenzia", "Resiutta", "Via Roma 1", "33010 Resiutta (UD)"),
 ]
 
 ICON = {
@@ -56,7 +55,7 @@ def schema():
         "logo": "https://www.onoranzelasindone.it/assets/img/logo.png",
         "telephone": TEL_FISSO, "email": EMAIL,
         "openingHours": "Mo-Su 00:00-23:59",
-        "areaServed": ["Tolmezzo", "Carnia", "Alto Friuli", "Pontebba", "Resiutta", "Canal del Ferro", "Val Canale"],
+        "areaServed": ["Tolmezzo", "Carnia", "Alto Friuli", "Pontebba", "Canal del Ferro", "Val Canale"],
         "address": {"@type": "PostalAddress", "streetAddress": "Via Morgagni 2/A", "postalCode": "33028",
                     "addressLocality": "Tolmezzo", "addressRegion": "UD", "addressCountry": "IT"},
         "department": [
@@ -144,6 +143,7 @@ def foot():
   </div>
   <div class="foot-bottom">
     <span>© La Sindone di Floreani Sandra · P.IVA {PIVA}</span>
+    <span class="credit">Sviluppo web: <a href="https://www.jdevpro.it/" rel="noopener noreferrer" target="_blank">Jacopo Ellero — JDevPro</a></span>
     <span><a href="https://www.iubenda.com/privacy-policy/72472946" rel="noopener">Privacy</a> · <a href="https://www.iubenda.com/privacy-policy/72472946/cookie-policy" rel="noopener">Cookie</a></span>
   </div>
 </div></footer>
@@ -179,13 +179,13 @@ def sedi_block():
         out += f"""<div class="sede"><span class="tag">{tipo}</span><h3>{c}</h3>
 <address>{v}<br>{cap}</address>
 <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query={q}" target="_blank" rel="noopener">{ICON['pin']} Indicazioni</a></div>"""
-    return f'<div class="grid g3">{out}</div>'
+    return f'<div class="grid g2 sedi">{out}</div>'
 
 # ------------------------------------------------------------------ pagine
 PAGES = {}
 
 PAGES["index.html"] = ("Onoranze funebri a Tolmezzo e in Carnia | La Sindone – Alto Friuli",
-"La Sindone Onoranze Funebri: sede a Tolmezzo, agenzie a Pontebba e Resiutta. Reperibili 24 ore su 24 in tutto l'Alto Friuli. Funerali, cremazione, trasporti, lapidi.",
+"La Sindone Onoranze Funebri: sede a Tolmezzo e agenzia a Pontebba. Reperibili 24 ore su 24 in tutto l'Alto Friuli. Funerali, cremazione, trasporti, lapidi.",
 f"""
 <section class="hero" aria-labelledby="hero-title"><div class="wrap">
   <div>
@@ -196,7 +196,7 @@ f"""
       <a class="btn btn-primary" href="tel:{TEL_CELL}">{ICON['phone']} Chiama 24h · {TEL_CELL_TXT}</a>
       <a class="btn btn-ghost" href="cosa-fare.html">Cosa fare subito</a>
     </div>
-    <p class="hero-note">Sede a Tolmezzo · Agenzie a Pontebba e Resiutta · Interveniamo in abitazioni, ospedali e case di riposo</p>
+    <p class="hero-note">Sede a Tolmezzo · Agenzia a Pontebba · Interveniamo in abitazioni, ospedali e case di riposo</p>
   </div>
 
 </div></section>
@@ -251,7 +251,7 @@ f"""
       <li>Reperibilità 24 ore su 24, anche nei fine settimana e nei giorni festivi</li>
       <li>Riti civili e religiosi, nel rispetto di ogni convinzione e credo</li>
       <li>Un unico riferimento per pratiche, cerimonia, cimitero e fiori</li>
-      <li>Presenti a Tolmezzo, Pontebba e Resiutta</li>
+      <li>Presenti a Tolmezzo e Pontebba</li>
     </ul>
     <a class="btn btn-ghost" href="chi-siamo.html">Conosci La Sindone</a>
   </div>
@@ -274,7 +274,7 @@ f"""
   <h2 id="zone">In tutto l'Alto Friuli</h2>
   <p class="lead center" style="max-width:60ch">Interveniamo in qualsiasi ospedale, clinica, casa di riposo o abitazione privata, e organizziamo trasporti ovunque sia necessario, in Italia e all'estero.</p>
   <div class="zones" style="margin:28px 0 48px">
-    <span>Tolmezzo</span><span>Carnia</span><span>Pontebba</span><span>Resiutta</span><span>Canal del Ferro</span><span>Val Canale</span><span>Tarvisio</span><span>Moggio Udinese</span><span>Chiusaforte</span><span>Enemonzo</span>
+    <span>Tolmezzo</span><span>Carnia</span><span>Pontebba</span><span>Canal del Ferro</span><span>Val Canale</span><span>Tarvisio</span><span>Moggio Udinese</span><span>Chiusaforte</span><span>Enemonzo</span>
   </div>
   {sedi_block()}
 </div></section>
@@ -458,7 +458,7 @@ page_hero("Necrologi", "Necrologi", "Annunci funebri e messaggi di cordoglio",
 """)
 
 PAGES["chi-siamo.html"] = ("Chi siamo – La Sindone di Floreani Sandra, Tolmezzo",
-"La Sindone Onoranze Funebri di Floreani Sandra: sede a Tolmezzo, agenzie a Pontebba e Resiutta. Esclusivista Rete Imprese Funebri per l'Alto Friuli.",
+"La Sindone Onoranze Funebri di Floreani Sandra: sede a Tolmezzo e agenzia a Pontebba. Esclusivista Rete Imprese Funebri per l'Alto Friuli.",
 page_hero("Chi siamo", "Chi siamo", "La Sindone, di Floreani Sandra",
  "Un punto di riferimento affidabile per le famiglie dell'Alto Friuli, che sanno di poter contare su di noi in ogni momento.") + f"""
 <section><div class="wrap split">
@@ -466,7 +466,7 @@ page_hero("Chi siamo", "Chi siamo", "La Sindone, di Floreani Sandra",
   <div class="prose">
     <p class="lead">La fiducia che le famiglie ripongono in noi nasce da un impegno semplice: alleggerire il peso dell'organizzazione e delle incombenze, perché un momento così difficile sia il più possibile sereno.</p>
     <p>Affrontiamo questo compito con <strong>sensibilità e discrezione</strong>, offrendo un'assistenza immediata e completa. Siamo sempre reperibili, 24 ore su 24, fine settimana e festivi compresi, e organizziamo qualsiasi rito, civile o religioso, nel rispetto di ogni convinzione e credo.</p>
-    <p>Con la sede di Tolmezzo e le agenzie di Pontebba e Resiutta seguiamo le famiglie della Carnia, del Canal del Ferro e della Val Canale.</p>
+    <p>Con la sede di Tolmezzo e l'agenzia di Pontebba seguiamo le famiglie della Carnia, del Canal del Ferro e della Val Canale.</p>
   </div>
 </div></section>
 <section class="alt"><div class="wrap">
@@ -483,8 +483,8 @@ page_hero("Chi siamo", "Chi siamo", "La Sindone, di Floreani Sandra",
 </div></section>
 """)
 
-PAGES["contatti.html"] = ("Contatti – La Sindone Onoranze Funebri, Tolmezzo · Pontebba · Resiutta",
-"Contatti e sedi di La Sindone Onoranze Funebri: Tolmezzo, Pontebba, Resiutta. Reperibilità 24h al 338 432 6940.",
+PAGES["contatti.html"] = ("Contatti – La Sindone Onoranze Funebri, Tolmezzo · Pontebba",
+"Contatti e sedi di La Sindone Onoranze Funebri: Tolmezzo e Pontebba. Reperibilità 24h al 338 432 6940.",
 page_hero("Contatti", "Contatti", "Parlate con noi",
  "Per un'urgenza chiamateci a qualsiasi ora. Per informazioni, preventivi o un colloquio potete anche scriverci.") + f"""
 <section><div class="wrap split" style="align-items:start">

@@ -16,13 +16,13 @@ Sito statico (HTML/CSS/JS, nessuna dipendenza). Le pagine si rigenerano con `pyt
 | `previdenza-funeraria.html` | Polizza previdenza funeraria |
 | `necrologi.html` | Ricerca annunci: da collegare al widget Rete Imprese Funebri / annuncifunebri.it già in uso |
 | `chi-siamo.html` | Sandra Floreani, valori, esclusiva Rete Imprese Funebri per l'Alto Friuli |
-| `contatti.html` | Telefoni, WhatsApp, email, modulo (apre una mail precompilata), 3 sedi con mappa |
+| `contatti.html` | Telefoni, WhatsApp, email, modulo (apre una mail precompilata), 2 sedi con mappa |
 
 ## Cosa cambia rispetto al sito attuale
 - **Il telefono 24h è sempre visibile**: barra in alto, box in hero e su mobile pulsanti fissi "Chiama ora" e "WhatsApp".
 - **Nuova guida "Cosa fare subito"**: è la prima ricerca di chi ha appena perso qualcuno. Il concorrente più forte della zona (De Franceschi, Paluzza) la ha già.
-- **Fiducia**: il volto di Sandra è in primo piano ("una persona, non un centralino"), con le 3 sedi e l'esclusiva Rete Imprese Funebri.
-- **SEO locale**: title e H1 nominano Tolmezzo, la Carnia e l'Alto Friuli. Ci sono i dati strutturati `FuneralHome` con le 3 sedi, una pagina per ogni servizio e l'elenco delle zone servite. Questo serve anche a non confondersi con l'omonima "La Sindone" di Torino/Moncalieri (onoranzefunebrilasindone.it).
+- **Fiducia**: il volto di Sandra è in primo piano ("una persona, non un centralino"), con le 2 sedi e l'esclusiva Rete Imprese Funebri.
+- **SEO locale**: title e H1 nominano Tolmezzo, la Carnia e l'Alto Friuli. Ci sono i dati strutturati `FuneralHome` con le 2 sedi, una pagina per ogni servizio e l'elenco delle zone servite. Questo serve anche a non confondersi con l'omonima "La Sindone" di Torino/Moncalieri (onoranzefunebrilasindone.it).
 - **Correzioni**: rimossi i testi duplicati, i refusi ("Via Morgani", "il servizi", "di svolge", "una caro") e i link a "#" (Facebook, catalogo).
 - **Accessibilità**: testo grande, contrasto alto, pulsanti larghi e navigazione da tastiera.
 
@@ -52,7 +52,7 @@ Le foto originali sono piccole (circa 540 px). **Servono foto nuove**: sede, sal
 - [ ] WhatsApp sul 338 432 6940 (risulta dalle directory, non dal sito)
 - [ ] Indirizzo corretto: Via Morgagni 2/A (il sito attuale riporta "Morgani")
 - [ ] Anno di fondazione e storia: non presenti sul sito, utili contro i concorrenti ("dal 1964", "dal 1978")
-- [ ] Orari d'ufficio delle 3 sedi
+- [ ] Orari d'ufficio delle 2 sedi
 - [ ] Pagina Facebook (ora il link va a "#") e numero verde ("in attivazione")
 - [ ] Disponibilità di una sala del commiato / casa funeraria (Piazza e De Franceschi la promuovono)
 - [ ] Integrazione del widget necrologi annuncifunebri.it (Rete Imprese Funebri)
