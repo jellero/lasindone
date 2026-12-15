@@ -83,9 +83,6 @@ def head(title, desc, page):
 <meta property="og:locale" content="it_IT">
 <meta name="theme-color" content="#6b2a2c">
 <link rel="icon" href="assets/img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 {schema() if page == "index.html" else ""}
 </head>
@@ -144,7 +141,7 @@ def foot():
   <div class="foot-bottom">
     <span>© La Sindone di Floreani Sandra · P.IVA {PIVA}</span>
     <span class="credit">Sviluppo web: <a href="https://www.jdevpro.it/" rel="noopener noreferrer" target="_blank">Jacopo Ellero — JDevPro</a></span>
-    <span><a href="https://www.iubenda.com/privacy-policy/72472946" rel="noopener">Privacy</a> · <a href="https://www.iubenda.com/privacy-policy/72472946/cookie-policy" rel="noopener">Cookie</a></span>
+    <span><a href="privacy.html">Privacy</a> · <a href="cookie.html">Cookie</a></span>
   </div>
 </div></footer>
 <div class="callbar" role="navigation" aria-label="Contatto rapido">
@@ -518,7 +515,7 @@ page_hero("Contatti", "Contatti", "Parlate con noi",
           <option>Previdenza funeraria</option><option>Omaggio floreale</option><option>Altro</option>
         </select></div>
       <div><label for="msg">Messaggio</label><textarea id="msg" name="msg" rows="5"></textarea></div>
-      <label class="check"><input type="checkbox" required> <span>Ho letto l'<a href="https://www.iubenda.com/privacy-policy/72472946" target="_blank" rel="noopener">informativa privacy</a></span></label>
+      <label class="check"><input type="checkbox" required> <span>Ho letto l'<a href="privacy.html" target="_blank">informativa privacy</a></span></label>
       <button class="btn btn-primary" type="submit">Invia richiesta</button>
       <small>Per un'urgenza non usate il modulo: chiamate il {TEL_CELL_TXT}.</small>
     </form>
@@ -527,6 +524,92 @@ page_hero("Contatti", "Contatti", "Parlate con noi",
 <section class="alt"><div class="wrap">
   <div class="section-head"><span class="eyebrow">Le nostre sedi</span><h2>Dove trovarci</h2></div>
   {sedi_block()}
+</div></section>
+""")
+
+
+PAGES["privacy.html"] = ("Privacy policy | La Sindone Onoranze Funebri",
+"Informativa sul trattamento dei dati personali di La Sindone di Floreani Sandra, Tolmezzo.",
+f"""<section class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> › Privacy</div>
+  <h1>Informativa sulla privacy</h1>
+</div></section>
+<section><div class="wrap narrow prose">
+<p class="lead">Informativa ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 ("GDPR") per chi visita questo sito e per chi ci contatta.</p>
+
+<h2>Titolare del trattamento</h2>
+<p><strong>La Sindone di Floreani Sandra</strong><br>Via Morgagni 2/A, 33028 Tolmezzo (UD)<br>P.IVA 02791340306<br>Email: <a href="mailto:{EMAIL}">{EMAIL}</a> · Tel. <a href="tel:{TEL_FISSO}">{TEL_FISSO_TXT}</a></p>
+
+<h2>Quali dati trattiamo</h2>
+<h3>Dati di navigazione</h3>
+<p>Il server che ospita il sito registra automaticamente alcuni dati tecnici necessari al suo funzionamento e alla sua sicurezza: indirizzo IP, data e ora della richiesta, pagina visitata, tipo di browser e sistema operativo. Questi dati non vengono usati per identificare i visitatori né per finalità di marketing.</p>
+<h3>Dati che ci fornite voi</h3>
+<p>Quando ci contattate per telefono, email, WhatsApp o tramite il modulo della pagina Contatti, trattiamo i dati che ci comunicate (nome, recapiti, contenuto della richiesta). Il modulo del sito non salva nulla: apre il vostro programma di posta con il messaggio già compilato, che decidete voi se inviare.</p>
+<h3>Dati relativi al servizio funebre</h3>
+<p>Per organizzare un servizio trattiamo i dati della persona defunta e dei familiari necessari per le pratiche con Comuni, ASL, cimiteri, parrocchie ed enti, per la pubblicazione di epigrafi e necrologi e per la fatturazione. Eventuali informazioni sulle convinzioni religiose sono trattate solo per organizzare il rito che ci viene richiesto.</p>
+
+<h2>Perché li trattiamo e su quale base</h2>
+<ul>
+  <li><strong>Rispondere alle vostre richieste ed eseguire i servizi richiesti</strong>: esecuzione di un contratto o di misure precontrattuali (art. 6.1.b GDPR).</li>
+  <li><strong>Adempiere agli obblighi di legge</strong> (fiscali, contabili, di polizia mortuaria): obbligo legale (art. 6.1.c GDPR).</li>
+  <li><strong>Garantire la sicurezza e il funzionamento del sito</strong>: legittimo interesse del titolare (art. 6.1.f GDPR).</li>
+  <li><strong>Pubblicare epigrafi e necrologi</strong>: su incarico e con il consenso dei familiari.</li>
+</ul>
+
+<h2>Per quanto tempo li conserviamo</h2>
+<ul>
+  <li>Richieste di informazioni non seguite da un incarico: fino a 12 mesi.</li>
+  <li>Documenti contabili e fiscali: 10 anni, come previsto dalla legge.</li>
+  <li>Dati di navigazione: per il tempo strettamente necessario alla sicurezza del sito.</li>
+</ul>
+
+<h2>A chi possono essere comunicati</h2>
+<p>I dati non vengono diffusi né venduti. Possono essere comunicati, solo per le finalità indicate, a:</p>
+<ul>
+  <li>enti pubblici e privati coinvolti nel servizio (Comuni, ASL, cimiteri, crematori, parrocchie);</li>
+  <li>testate e servizi di pubblicazione di necrologi, su incarico della famiglia;</li>
+  <li>fornitori che ci supportano (hosting del sito, consulente fiscale), nominati responsabili del trattamento.</li>
+</ul>
+<p>I dati sono trattati in Italia e nell'Unione europea.</p>
+
+<h2>Collegamenti a servizi esterni</h2>
+<p>Il sito contiene semplici link a servizi di terzi (Google Maps, WhatsApp). Il sito non incorpora questi servizi e non trasmette loro dati: solo se cliccate un link venite indirizzati al servizio esterno, che tratta i dati secondo la propria informativa.</p>
+
+<h2>I vostri diritti</h2>
+<p>Potete chiedere in ogni momento l'accesso ai vostri dati, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità e opporvi al trattamento (artt. 15–22 GDPR), scrivendo a <a href="mailto:{EMAIL}">{EMAIL}</a>. Avete inoltre il diritto di proporre reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">www.garanteprivacy.it</a>).</p>
+
+<p><small>Ultimo aggiornamento: dicembre 2026.</small></p>
+</div></section>
+""")
+
+PAGES["cookie.html"] = ("Cookie policy | La Sindone Onoranze Funebri",
+"Cookie policy del sito di La Sindone Onoranze Funebri: il sito non usa cookie né strumenti di tracciamento.",
+f"""<section class="page-hero"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> › Cookie</div>
+  <h1>Cookie policy</h1>
+</div></section>
+<section><div class="wrap narrow prose">
+<p class="lead">Questo sito non utilizza cookie né altri strumenti di tracciamento.</p>
+
+<h2>Cosa significa</h2>
+<ul>
+  <li>Nessun cookie tecnico, analitico o di profilazione viene salvato sul vostro dispositivo.</li>
+  <li>Nessun servizio di statistiche (come Google Analytics) e nessun pixel pubblicitario.</li>
+  <li>Nessun contenuto di terze parti incorporato: i caratteri tipografici e le immagini sono ospitati sul nostro server.</li>
+</ul>
+<p>Per questo non vi chiediamo alcun consenso e non mostriamo banner sui cookie.</p>
+
+<h2>Link a siti esterni</h2>
+<p>Alcuni link portano a servizi di terzi (Google Maps, WhatsApp). Se li aprite, quei siti possono usare i propri cookie, secondo le loro informative.</p>
+
+<h2>Come gestire i cookie nel browser</h2>
+<p>Potete comunque controllare e cancellare i cookie dalle impostazioni del vostro browser (Chrome, Firefox, Safari, Edge).</p>
+
+<h2>Aggiornamenti</h2>
+<p>Se in futuro introdurremo strumenti che usano cookie, aggiorneremo questa pagina e, dove previsto dalla legge, vi chiederemo il consenso prima di attivarli.</p>
+<p>Per domande: <a href="mailto:{EMAIL}">{EMAIL}</a>. Vedi anche l'<a href="privacy.html">informativa privacy</a>.</p>
+
+<p><small>Ultimo aggiornamento: dicembre 2026.</small></p>
 </div></section>
 """)
 
