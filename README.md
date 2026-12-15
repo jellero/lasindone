@@ -6,7 +6,7 @@ Demo statica del restyling di <https://www.onoranzelasindone.it/>, pubblicata su
 Sviluppo web: Jacopo Ellero — [JDevPro](https://www.jdevpro.it/).
 
 La versione di produzione è in Astro, in un repository separato.
-`demo-astra/` contiene la build Astro in modalità demo (<https://jellero.github.io/lasindone/demo-astra/>), identica al sito di produzione salvo barra demo e `noindex`.
+`demo-astro/` contiene la build Astro in modalità demo (<https://jellero.github.io/lasindone/demo-astro/>), identica al sito di produzione salvo barra demo e `noindex`.
 
 ## Build
 HTML/CSS/JS statici, nessuna dipendenza. Le pagine si generano da `build.py`:
