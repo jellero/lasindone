@@ -372,6 +372,15 @@ page_hero("Servizi funebri", "Servizi funebri", "Cerimonie religiose e civili, o
   <a class="btn btn-ghost" href="contatti.html">Ordina un omaggio floreale</a></div>
   <div class="photo"><img src="assets/img/fiori.webp" alt="Composizioni floreali funebri di rose rosse e fiori misti" loading="lazy"></div>
 </div></section>
+
+<section id="sede"><div class="wrap split">
+  <div class="photo" style="width:100%;max-width:480px;justify-self:center"><img src="assets/img/sandra-sede.webp" alt="Sandra Floreani davanti alla vetrina de La Sindone Onoranze Funebri a Tolmezzo" loading="lazy" width="640" height="640"></div>
+  <div class="prose"><span class="eyebrow">Vi aspettiamo in sede</span><h2 style="margin-top:0">Venite a trovarci a Tolmezzo</h2>
+  <p>Ogni scelta si fa meglio di persona, con calma. Nella nostra sede di <strong>Via Morgagni 2/A</strong> potete vedere cofani, urne, bronzi e articoli religiosi, e parlare direttamente con Sandra di ciò che desiderate per il vostro caro.</p>
+  <p>Se non potete spostarvi, veniamo noi da voi.</p>
+  <p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="tel:{TEL_CELL}">{ICON['phone']} Chiama {TEL_CELL_TXT}</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Via+Morgagni+2/A,+33028+Tolmezzo+(UD)" target="_blank" rel="noopener">{ICON['pin']} Indicazioni</a></p></div>
+</div></section>
 """)
 
 PAGES["cremazione.html"] = ("Cremazione a Tolmezzo e in Alto Friuli: come funziona | La Sindone",
