@@ -371,3 +371,16 @@ section{padding:84px 0}
 .sede h3{font-size:2.1rem}
 .sede address{font-size:1.12rem}
 .credit a{color:#efe6dc;font-weight:600}
+/* anteprima spazio necrologi (prima del widget) */
+.necro-preview{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.necro-search{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;margin-bottom:24px}
+.necro-search .field{border:1.5px solid var(--line);border-radius:999px;padding:13px 18px;color:var(--muted);background:var(--paper)}
+.necro-search .btn{pointer-events:none;opacity:.55}
+.necro-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.necro-skel{border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--paper)}
+.necro-skel .ph-photo{width:84px;height:84px;border-radius:50%;background:#ece5da;margin-bottom:6px}
+.necro-skel .ph-line{height:10px;border-radius:6px;background:#ece5da}
+.necro-skel .w70{width:70%}.necro-skel .w40{width:40%}.necro-skel .w55{width:55%}
+.necro-note{text-align:center;color:var(--ink-soft);margin:26px 0 0}
+@media (max-width:900px){.necro-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.necro-search{grid-template-columns:1fr}.necro-grid{grid-template-columns:1fr 1fr}}

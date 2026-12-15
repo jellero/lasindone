@@ -11,7 +11,6 @@ FAX_TXT = "0433 457668"
 EMAIL = "info@onoranzelasindone.it"
 WA = "https://wa.me/393384326940"
 PIVA = "02791340306"
-NECROLOGI_LIVE = "https://www.onoranzelasindone.it/epigrafi-online"
 CATALOGO_LIVE = "https://www.onoranzelasindone.it/catalogo/"
 
 SEDI = [
@@ -257,13 +256,8 @@ f"""
 <section class="sage" aria-labelledby="necro"><div class="wrap">
   <div class="section-head center" style="text-align:center"><span class="eyebrow">Necrologi</span>
   <h2 id="necro">Annunci funebri e messaggi di cordoglio</h2>
-  <p class="lead">Cercate una persona per nome, cognome o paese: potete leggere l'annuncio, conoscere orari e luogo delle esequie e lasciare un pensiero alla famiglia.</p></div>
-  <form class="search-box" action="necrologi.html" role="search">
-    <label for="q" class="skip">Cerca un necrologio</label>
-    <input id="q" name="q" type="search" placeholder="Nome, cognome o paese">
-    <button class="btn btn-primary" type="submit">Cerca</button>
-  </form>
-  <p class="placeholder-note"><a href="necrologi.html">Vedi tutti gli annunci →</a></p>
+  <p class="lead">Orari e luoghi delle esequie e messaggi di cordoglio gratuiti alla famiglia, consultabili anche da smartphone.</p></div>
+  <p style="text-align:center"><a class="btn btn-primary" href="necrologi.html">Vai ai necrologi</a></p>
 </div></section>
 
 <section aria-labelledby="zone"><div class="wrap" style="text-align:center">
@@ -441,20 +435,21 @@ page_hero("Previdenza funeraria", "Previdenza funeraria", "Decidere per tempo, c
 """)
 
 PAGES["necrologi.html"] = ("Necrologi e annunci funebri – Tolmezzo, Carnia, Canal del Ferro | La Sindone",
-"Annunci funebri ed epigrafi online curati da La Sindone: cerca per nome o paese e lascia un messaggio di cordoglio alla famiglia.",
-page_hero("Necrologi", "Necrologi", "Annunci funebri e messaggi di cordoglio",
- "Qui trovate gli annunci delle persone che accompagniamo, con le informazioni sulle esequie. Potete lasciare un pensiero che consegneremo alla famiglia.") + f"""
+"Annunci funebri e necrologi di La Sindone Onoranze Funebri: orari e luoghi delle esequie e messaggi di cordoglio gratuiti alla famiglia.",
+page_hero("Necrologi", "Condoglianze online", "Annunci funebri e necrologi",
+ "Consultate gli annunci in corso, con orari e luoghi delle esequie, e lasciate un messaggio di cordoglio gratuito alla famiglia. Un servizio semplice, pensato per essere vicini anche a distanza.") + f"""
 <section><div class="wrap">
-  <form class="search-box" action="{NECROLOGI_LIVE}" role="search" target="_blank">
-    <label for="q2" class="skip">Cerca un necrologio</label>
-    <input id="q2" name="q" type="search" placeholder="Nome, cognome o paese di residenza">
-    <button class="btn btn-primary" type="submit">Cerca</button>
-  </form>
-  <div class="memo-grid" aria-label="Anteprima grafica degli annunci">
-    {''.join(f'<div class="memo"><div class="portrait">{ICON["user"]}</div><h3>Nome Cognome</h3><div class="meta">di __ anni · Paese</div><a href="{NECROLOGI_LIVE}" target="_blank" rel="noopener">Lascia un messaggio</a></div>' for _ in range(4))}
+  <div class="necro-preview" aria-label="Spazio riservato agli annunci funebri">
+    <div class="necro-search" aria-hidden="true">
+      <span class="field">Nome e cognome</span>
+      <span class="field">Comune o località</span>
+      <span class="btn btn-primary">Cerca</span>
+    </div>
+    <div class="necro-grid" aria-hidden="true">
+      {''.join('<div class="necro-skel"><span class="ph-photo"></span><span class="ph-line w70"></span><span class="ph-line w40"></span><span class="ph-line w55"></span></div>' for _ in range(8))}
+    </div>
+    <p class="necro-note">Gli annunci funebri saranno pubblicati qui a breve.<br>Per informazioni su un funerale in corso chiamateci a qualsiasi ora: <a href="tel:{TEL_CELL}">{TEL_CELL_TXT}</a>.</p>
   </div>
-  <p class="placeholder-note">Anteprima grafica: nella versione definitiva qui verranno mostrati in automatico gli annunci del servizio Rete Imprese Funebri già in uso.<br>
-  <a href="{NECROLOGI_LIVE}" target="_blank" rel="noopener">Consulta ora gli annunci sul sito attuale →</a></p>
 </div></section>
 <section class="alt"><div class="wrap split">
   <div class="photo"><img src="assets/img/epigrafi.webp" alt="Epigrafi, libro delle firme e ricordini" loading="lazy"></div>
